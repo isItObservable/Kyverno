@@ -12,6 +12,8 @@ metadata:
   labels:
     app: otelcontribcol
 rules:
+  - nonResourceURLs: [ "/metrics" ]
+    verbs: [ "get" ]
   - apiGroups:
       - "openreports.io"
     resources:
